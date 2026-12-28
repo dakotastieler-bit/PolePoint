@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PolePoint</title>
+  </head>
+  <body>
+<h1>Pole<span>Point</span></h1>
+<p>From pole ID to pinpoint location.</p>
+    <label for="poleId">Pole ID:</label>
+<input type="text" id="poleId" placeholder="Enter pole ID">
+<button id="searchButton">Locate Pole</button>
+    <div id="results">
+  <h2>Search Results</h2>
+  <p id="latitude">Latitude: --</p>
+  <p id="longitude">Longitude: --</p>
+     <button id="mapsButton" disabled>Open in Google Maps</button>
+<button id="copyButton" disabled>Copy Coordinates</button> 
+</div>
+   <footer>
+  Developed by Dakota Stieler | 2026
+</footer> 
+    <script src="./script.js"></script>
+  </body>
+</html>
